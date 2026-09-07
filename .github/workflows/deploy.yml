@@ -33,7 +33,7 @@ jobs:
             echo "::error::COOLIFY_APP_UUID variable is not set"
             exit 1
           fi
-          RESP=$(curl -fsS -X GET \
+          RESP=$(curl -fsS -X POST \
             "https://cool.kompot.ai/api/v1/deploy?uuid=$UUID&force=false" \
             -H "Authorization: Bearer $COOLIFY_API_TOKEN")
           echo "Coolify response: $RESP"
