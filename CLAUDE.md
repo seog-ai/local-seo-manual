@@ -59,3 +59,8 @@ npm run build               # catches broken links; `dev` does not
 `.github/workflows/deploy.yml` → Coolify `seog-manual`. Promote from the workspace with
 `./scripts/release.sh manual`. Requires the repo variable `COOLIFY_APP_UUID` and the
 `COOLIFY_API_TOKEN` secret.
+
+## Testing
+
+No runner here — the unit layer for this repo is `npm run typecheck`, run by the workspace's
+`scripts/test.sh unit` (see the workspace CLAUDE.md "Testing").
