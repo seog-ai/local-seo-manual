@@ -182,12 +182,12 @@ One more register rule. Compliance material is a reading of published terms, not
 ## Mechanics
 
 ```bash
-npm install
-npm run dev      # http://localhost:3007
-npm run build    # run this before opening a pull request
+pnpm install
+pnpm run dev      # http://localhost:3007
+pnpm run build    # run this before opening a pull request
 ```
 
-`npm run build` is the only check that catches broken links and anchors; `npm run dev` does not. Read its output rather than its exit code — broken links are configured to **warn**, not fail, so that one stale relative link cannot block a deploy of thirty-plus pages. A clean exit with warnings in the log is not a clean build.
+`pnpm run build` is the only check that catches broken links and anchors; `pnpm run dev` does not. Read its output rather than its exit code — broken links are configured to **warn**, not fail, so that one stale relative link cannot block a deploy of thirty-plus pages. A clean exit with warnings in the log is not a clean build.
 
 Chapters live in `docs/<part>/<slug>.md`. Filenames are lowercase and hyphenated and are part of the public URL, so renaming one breaks inbound links — prefer a new file with a pointer over a rename. Every page needs `title`, `sidebar_position` and a one-sentence `description` under 160 characters, written for a search result rather than for the sidebar.
 

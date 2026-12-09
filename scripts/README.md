@@ -1,10 +1,10 @@
 # Manual tooling
 
-Three scripts. None of them runs during a deploy — this directory is a **separate dependency root** (`scripts/package.json`) precisely so the site's `npm ci --include=dev` never installs Playwright while building a docs image.
+Three scripts. None of them runs during a deploy — this directory is a **separate dependency root** (`scripts/package.json`) precisely so the site's `pnpm install --frozen-lockfile` never installs Playwright while building a docs image.
 
 ```bash
-cd scripts && npm install     # once
-npx playwright install chromium
+cd scripts && pnpm install     # once
+pnpm exec playwright install chromium
 ```
 
 Node resolves `playwright` from `scripts/node_modules` because ESM resolution walks up from the importing file, so the scripts run from the repo root:

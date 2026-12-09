@@ -1,0 +1,24 @@
+# Dependency build scripts pnpm may run (pnpm 11 refuses unlisted ones).
+allowBuilds:
+  # postinstall only prints a funding banner — nothing to build
+  core-js: false
+
+# One Docusaurus version for the whole tree. @easyops-cn/docusaurus-search-local
+# asks for "^2 || ^3" and pulled a second copy (3.10.2) of these. npm's flat tree
+# hid that; under pnpm theme-mermaid ended up with its own theme-common, whose
+# React context ColorModeProvider never fills, and the build failed on every
+# page with a Mermaid diagram. Keep these at the version core is pinned to.
+overrides:
+  '@docusaurus/babel': 3.10.0
+  '@docusaurus/bundler': 3.10.0
+  '@docusaurus/core': 3.10.0
+  '@docusaurus/cssnano-preset': 3.10.0
+  '@docusaurus/logger': 3.10.0
+  '@docusaurus/mdx-loader': 3.10.0
+  '@docusaurus/module-type-aliases': 3.10.0
+  '@docusaurus/plugin-content-docs': 3.10.0
+  '@docusaurus/theme-common': 3.10.0
+  '@docusaurus/types': 3.10.0
+  '@docusaurus/utils': 3.10.0
+  '@docusaurus/utils-common': 3.10.0
+  '@docusaurus/utils-validation': 3.10.0

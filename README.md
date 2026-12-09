@@ -129,9 +129,9 @@ Found something wrong? [Open an issue](https://github.com/seog-ai/local-seo-manu
 ## Running it locally
 
 ```bash
-npm install
-npm run dev      # http://localhost:3007
-npm run build    # catches broken links; `dev` does not
+pnpm install
+pnpm run dev      # http://localhost:3007
+pnpm run build    # catches broken links; `dev` does not
 ```
 
 ## License

@@ -2,7 +2,7 @@
 /**
  * Post-build SEO audit.
  *
- * Runs over `build/` after every `npm run build` (including the production image
+ * Runs over `build/` after every `pnpm run build` (including the production image
  * build), so a chapter cannot ship without the head tags that make it findable.
  *
  * ERRORS fail the build — they are things that break indexing or produce a

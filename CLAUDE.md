@@ -46,12 +46,12 @@ Ground every lab against the workspace:
 ## Commands
 
 ```bash
-npm install
-npm run dev                 # http://localhost:3007
-npm run build               # catches broken links; `dev` does not
+pnpm install
+pnpm run dev                 # http://localhost:3007
+pnpm run build               # catches broken links; `dev` does not
 ```
 
-**Verify before PR:** `npm run build`.
+**Verify before PR:** `pnpm run build`.
 
 ## Deploying
 
@@ -62,5 +62,5 @@ npm run build               # catches broken links; `dev` does not
 
 ## Testing
 
-No runner here — the unit layer for this repo is `npm run typecheck`, run by the workspace's
+No runner here — the unit layer for this repo is `pnpm run typecheck`, run by the workspace's
 `scripts/test.sh unit` (see the workspace CLAUDE.md "Testing").

@@ -169,7 +169,7 @@ not a 400 — for the same content. UI parity is not API parity.
 
 ## 4. Before you open a pull request
 
-- `npm run build` passes. It catches broken links; `npm run start` does not.
+- `pnpm run build` passes. It catches broken links; `pnpm run start` does not.
 - No `:::` admonitions, no MDX.
 - Every new fact in Part V has an ID, a verdict, a date and a probe.
 - Every lab names a real screen and states a cost.

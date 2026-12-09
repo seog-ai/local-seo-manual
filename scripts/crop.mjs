@@ -7,7 +7,7 @@
 //
 // This crops named regions out of captures that capture.mjs already produced. It touches
 // no app and no network — the inputs are files in this repo — so it is re-runnable at any
-// time, and `npm run build` is the only thing that has to pass afterwards.
+// time, and `pnpm run build` is the only thing that has to pass afterwards.
 //
 //   node scripts/crop.mjs            # all
 //   node scripts/crop.mjs grid-panel # one

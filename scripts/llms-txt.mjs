@@ -9,7 +9,7 @@
  *   llms-full.txt — the territory: every chapter's prose in one file
  *
  * Generated rather than hand-written so it cannot drift from the chapters. Run it
- * before `npm run build` (the `prebuild` script does this automatically).
+ * before `pnpm run build` (the `prebuild` script does this automatically).
  *
  *   node scripts/llms-txt.mjs
  */

@@ -1,0 +1,4 @@
+# A separate dependency root on purpose (see package.json "description"): this file
+# stops pnpm from treating ../ (the site) as the workspace root. None of these
+# dependencies has a build script to allow.
+allowBuilds: {}

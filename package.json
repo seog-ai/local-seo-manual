@@ -1,6 +1,7 @@
 {
   "name": "local-seo-manual",
   "version": "0.1.0",
+  "packageManager": "pnpm@11.25.0",
   "private": true,
   "description": "The Local SEO Manual \u2014 a free, hands-on manual for ranking a real business in Google's map pack (learn.seog.ai)",
   "scripts": {
