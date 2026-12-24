@@ -161,7 +161,6 @@ const config: Config = {
           items: [
             { label: 'Create a free account', href: 'https://app.seog.ai/sign-up' },
             { label: 'SEOG', href: 'https://seog.ai' },
-            { label: 'Product guide', href: 'https://docs.seog.ai/product/intro' },
           ],
         },
         {
